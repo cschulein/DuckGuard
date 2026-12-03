@@ -1,0 +1,61 @@
+The bypass keystroke version of the inject.bin file
+
+ATTACKMODE HID
+DELAY 2000
+GUI r
+DELAY 500
+STRINGLN powershell
+DELAY 1000
+STRING Get-CimInstance Win32_
+DELAY 1000
+STRING ComputerSyste
+DELAY 1000
+STRING m | Select-Object Man
+DELAY 1000
+STRING ufacturer,Model
+DELAY 1000
+STRING ,TotalPhysicalM
+DELAY 1000
+STRING emory | Out-File "$
+DELAY 1000
+STRING env:USERPROFILE\
+DELAY 1000
+STRING Desktop\HardwareRe
+DELAY 1000
+STRINGLN port.txt"
+DELAY 1000
+STRING Get-CimInstance 
+DELAY 1000
+STRING Win32_Processor |
+DELAY 1000
+STRING Select-Object 
+DELAY 1000
+STRING Name| Out-File 
+DELAY 1000
+STRING "$env:USERPR
+DELAY 1000
+STRING OFILE\Desktop\
+DELAY 1000
+STRING HardwareReport.
+DELAY 1000
+STRINGLN txt" -Append
+DELAY 1000
+STRING Get-CimInstance 
+DELAY 1000
+STRING Win32_VideoC
+DELAY 1000
+STRING ontroller | 
+DELAY 1000
+STRING Select-Object 
+DELAY 1000
+STRING Name | Out-File 
+DELAY 1000
+STRING "$env:USERPR
+DELAY 1000
+STRING OFILE\Desktop\
+DELAY 1000
+STRING HardwareReport
+DELAY 1000
+STRINGLN .txt" -Append
+DELAY 1000
+STRINGLN exit

@@ -1,0 +1,20 @@
+The first iteration of the inject.bin file
+
+REM DuckGuard - Original Hardware Information Payload
+REM Collects basic hardware information for security testing
+
+ATTACKMODE HID
+DELAY 1000
+
+GUI r
+DELAY 500
+STRINGLN powershell
+DELAY 1000
+
+STRINGLN Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer,Model,TotalPhysicalMemory | Out-File "$env:USERPROFILE\Desktop\HardwareReport.txt"
+
+STRINGLN Get-CimInstance Win32_Processor | Select-Object Name | Out-File "$env:USERPROFILE\Desktop\HardwareReport.txt" -Append
+
+STRINGLN Get-CimInstance Win32_VideoController | Select-Object Name | Out-File "$env:USERPROFILE\Desktop\HardwareReport.txt" -Append
+
+STRINGLN exit
