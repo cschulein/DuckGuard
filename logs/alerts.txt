@@ -1,0 +1,254 @@
+[2026-12-01 14:39:19] [LOW] Process: powershell.exe | PID: 1540 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-01 14:39:24] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-01 14:39:24] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-01 14:47:30] [LOW] Process: powershell.exe | PID: 42712 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-01 14:47:35] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-01 14:47:35] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-01 15:10:10] [LOW] Process: powershell.exe | PID: 37012 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-01 15:10:12] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-01 15:10:12] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-01 15:10:13] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:13] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:10:18] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:18] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:10:22] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:22] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:10:25] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:25] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:10:29] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:29] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:10:33] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:10:33] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:11:04] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-01 15:11:04] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-01 15:15:47] [INFO] HID disconnected: USB Input Device
+[2026-12-01 15:15:47] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 19:38:34] [INFO] USB storage device disconnected: D:\
+[2026-12-02 19:38:44] [LOW] Process: powershell.exe | PID: 33984 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 19:38:46] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:38:46] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:38:49] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 19:38:49] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 19:41:54] [ALERT] New USB storage device detected: D:\
+[2026-12-02 19:42:05] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 19:42:05] [INFO] HID disconnected: USB Input Device
+[2026-12-02 19:42:05] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 19:42:21] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 19:42:26] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 19:42:31] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 19:42:31] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 19:42:52] [INFO] USB storage device disconnected: D:\
+[2026-12-02 19:43:04] [LOW] Process: powershell.exe | PID: 11368 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 19:43:06] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:43:06] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:43:08] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 19:43:08] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 19:43:10] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:43:10] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:43:15] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:43:15] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:43:20] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:43:20] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:43:30] [INFO] HID disconnected: USB Input Device
+[2026-12-02 19:43:30] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 19:51:53] [ALERT] New USB storage device detected: D:\
+[2026-12-02 19:52:44] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 19:52:57] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 19:53:01] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 19:53:05] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 19:53:05] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 19:53:27] [INFO] USB storage device disconnected: D:\
+[2026-12-02 19:54:17] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 19:54:17] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 19:54:17] [MEDIUM] Process: powershell.exe | PID: 35820 | Threat Score: 40 | Reasons: New command shell launched, Shell launched shortly after USB connection
+[2026-12-02 19:54:19] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:54:19] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:54:23] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:54:23] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:54:30] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:54:30] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:54:34] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:54:34] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:54:45] [INFO] HID disconnected: USB Input Device
+[2026-12-02 19:54:45] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 19:57:11] [LOW] Process: powershell.exe | PID: 48040 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 19:57:13] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 19:57:13] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 19:57:15] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 19:57:15] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 19:57:20] [INFO] HID disconnected: USB Input Device
+[2026-12-02 19:57:20] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:00:42] [LOW] Process: powershell.exe | PID: 25616 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:00:44] [CRITICAL] Abnormally rapid keyboard input detected
+[2026-12-02 20:00:44] [BLOCKED] Keyboard input temporarily blocked for 3.0 seconds
+[2026-12-02 20:00:45] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:00:45] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:00:49] [ALERT] New USB storage device detected: D:\
+[2026-12-02 20:01:00] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:01:00] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:01:02] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 20:01:20] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:01:26] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 20:01:30] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 20:01:30] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:01:37] [INFO] USB storage device disconnected: D:\
+[2026-12-02 20:01:50] [LOW] Process: powershell.exe | PID: 51916 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:01:51] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:01:51] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:02:41] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:02:41] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:04:34] [LOW] Process: powershell.exe | PID: 11428 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:05:30] [LOW] Process: powershell.exe | PID: 14228 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:05:34] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:05:34] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:06:41] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:06:41] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:06:45] [LOW] Process: powershell.exe | PID: 3824 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:08:02] [ALERT] New USB storage device detected: D:\
+[2026-12-02 20:08:06] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:08:06] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:08:13] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:08:13] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:08:31] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 20:08:39] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:08:42] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 20:08:46] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 20:08:46] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:08:52] [INFO] USB storage device disconnected: D:\
+[2026-12-02 20:09:06] [LOW] Process: powershell.exe | PID: 17048 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:09:09] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:09:09] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:14:50] [ALERT] New USB storage device detected: D:\
+[2026-12-02 20:14:55] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 20:15:03] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:15:03] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:15:09] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:15:15] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 20:15:23] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 20:15:23] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:15:30] [INFO] USB storage device disconnected: D:\
+[2026-12-02 20:15:45] [LOW] Process: powershell.exe | PID: 16512 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:15:45] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:15:45] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:19:04] [LOW] Process: powershell.exe | PID: 15560 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:20:21] [LOW] Process: powershell.exe | PID: 39424 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:25:45] [ALERT] New USB storage device detected: D:\
+[2026-12-02 20:25:49] [WARNING] USB file modified: D:\payloads\BypassKeystrokeTime.bin
+[2026-12-02 20:25:51] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:25:51] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:26:03] [WARNING] New USB file created: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:26:06] [INFO] USB file removed: D:\inject.bin
+[2026-12-02 20:26:10] [WARNING] New USB file created: D:\inject.bin
+[2026-12-02 20:26:10] [INFO] USB file removed: D:\BypassKeystrokeTime.bin
+[2026-12-02 20:26:19] [INFO] USB storage device disconnected: D:\
+[2026-12-02 20:26:37] [LOW] Process: powershell.exe | PID: 25540 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:26:40] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:26:40] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:44:56] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:44:56] [ERROR] Isolation not confirmed: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:45:00] [LOW] Process: powershell.exe | PID: 41580 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:45:02] [DENIED] Keyboard rejected: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:45:02] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:03] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:45:03] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:45:03] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:04] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:05] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:06] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:07] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:08] [ERROR] Microsoft PnP Utility
+
+Failed to disable device:  HID\VID_03EB&PID_2401\7&33ff1933&0&0000
+Cannot disable critical system device.
+
+********************************** WARNING **********************************
+Interfering with critical system device may adversely impact system operation.
+This may affect your ability to boot Windows or access vital hardware resources.
+
+
+[2026-12-02 20:45:17] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:45:17] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:48:28] [ERROR] Could not safely isolate: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:48:31] [LOW] Process: powershell.exe | PID: 23580 | Threat Score: 10 | Reasons: New command shell launched
+[2026-12-02 20:48:33] [DENIED] Authorization rejected: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:48:34] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 20:48:34] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:48:36] [ERROR] Could not safely isolate: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:48:39] [DENIED] Authorization rejected: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 20:48:42] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:48:42] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 20:59:47] [BLOCKED] Unauthorized keyboard connected. Keyboard input suppressed.
+[2026-12-02 20:59:54] [RESTORED] Authorization block released.
+[2026-12-02 20:59:57] [INFO] HID disconnected: USB Input Device
+[2026-12-02 20:59:57] [INFO] HID disconnected: HID Keyboard Device
+[2026-12-02 21:00:05] [BLOCKED] Unauthorized keyboard connected. Keyboard input suppressed.
+[2026-12-02 21:00:10] [DENIED] Keyboard rejected: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 21:00:11] [ALERT] New HID device: USB Input Device | Device ID: USB\VID_03EB&PID_2401\111111111111
+[2026-12-02 21:00:11] [ALERT] New HID device: HID Keyboard Device | Device ID: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 21:00:21] [RESTORED] Authorization block released.
+[2026-12-02 21:00:27] [BLOCKED] Unauthorized keyboard connected. Keyboard input suppressed.
+[2026-12-02 21:00:29] [TRUSTED] Keyboard authorized: HID\VID_03EB&PID_2401\7&33FF1933&0&0000
+[2026-12-02 21:00:29] [RESTORED] Authorization block released.
