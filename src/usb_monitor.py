@@ -1,8 +1,8 @@
 
 import psutil
 import time
-import src.event_tracker as event_tracker
-import src.logger as logger
+import event_tracker
+import logger
 
 
 def get_usb_devices():

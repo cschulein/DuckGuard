@@ -1,9 +1,9 @@
 
 import psutil
 import time
-import src.event_tracker as event_tracker
-import src.logger as logger
-import src.response as response
+import event_tracker
+import logger
+import response
 
 
 def analyze_process(process):

@@ -3,12 +3,12 @@ import threading
 import time
 
 import usb_monitor
-import src.detector as detector
-import src.hid_monitor as hid_monitor
-import src.file_monitor as file_monitor
-import src.keyboard_monitor as keyboard_monitor
-import src.device_protection as device_protection
-import src.authentication as authentication
+import detector
+import hid_monitor
+import file_monitor
+import keyboard_monitor
+import device_protection
+import authentication
 
 
 def main():

@@ -2,7 +2,7 @@
 import os
 import time
 import usb_monitor
-import src.logger as logger
+import logger
 
 
 def scan_files(device):

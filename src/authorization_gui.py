@@ -2,7 +2,7 @@
 import tkinter as tk
 import secrets
 
-import src.authentication as authentication
+import authentication
 
 
 BACKGROUND = "#111827"

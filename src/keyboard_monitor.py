@@ -5,7 +5,7 @@ import threading
 
 from collections import deque
 
-import src.logger as logger
+import logger
 
 
 PROTECTION_ENABLED = True

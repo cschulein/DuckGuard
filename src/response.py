@@ -1,6 +1,6 @@
 
 import psutil
-import src.logger as logger
+import logger
 
 PROTECTION_ENABLED = False
 AUTO_TERMINATE_THRESHOLD = 80

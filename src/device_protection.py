@@ -9,9 +9,9 @@ import pythoncom
 
 from pathlib import Path
 
-import src.logger as logger
-import src.authorization_gui as authorization_gui
-import src.keyboard_monitor as keyboard_monitor
+import logger
+import authorization_gui
+import keyboard_monitor
 
 
 PROTECTION_ENABLED = True
